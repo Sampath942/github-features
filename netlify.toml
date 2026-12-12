@@ -1,4 +1,11 @@
 [build]
-  publish = "."
+  publish = "public"
 [functions]
   directory = "netlify/functions"
+
+# Send the homepage and any unknown path to the GitHub repo.
+# Functions under /.netlify/functions/ are not affected.
+[[redirects]]
+  from = "/*"
+  to = "https://github.com/Sampath942/github-features"
+  status = 302
