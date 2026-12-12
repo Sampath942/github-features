@@ -56,7 +56,7 @@ You need:
 1. Clone this repository and install the node dependencies:
 
    ```sh
-   npm install ci
+   npm ci
    ```
 
 2. Apply the migration in `supabase/migrations` to your Supabase project. It creates the `view_count` table, its unique username constraint, and the atomic `record_view` function.
@@ -105,7 +105,7 @@ The integration test sends requests through the local Netlify function and verif
 4. In another terminal, opt in to and run the integration test:
 
    ```sh
-   export RUN_INTEGRATION_TESTS = "1"
+   export RUN_INTEGRATION_TESTS=1
    go test ./tests/integration
    ```
 
